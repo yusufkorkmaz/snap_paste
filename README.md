@@ -6,6 +6,8 @@
 
 > Yerel Swift uygulaması · Electron yok · Harici bağımlılık yok · Apple Silicon + Intel · macOS 13+
 
+[SnapPaste kullanım rehberi · Yusuf Korkmaz](https://www.yusufkorkmaz.dev/snappaste)
+
 ---
 
 ## Hızlı kurulum
